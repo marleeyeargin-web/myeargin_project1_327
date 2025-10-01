@@ -1,0 +1,685 @@
+ @import url("https://use.typekit.net/far4cgo.css");
+
+ @import url("https://use.typekit.net/far4cgo.css");
+ 
+body {
+  background-color: #FFFEF0;
+  margin: 0;
+}
+.h_container {
+  display: flex;
+  flex-direction: column;
+  min-height: 180vh;
+}
+.sp_container {
+  display: flex;
+  flex-direction: column;
+  min-height: 280vh;
+}
+.e_container {
+  display: flex;
+  flex-direction: column;
+  min-height: 145vh;
+}
+.a_container {
+  display: flex;
+  flex-direction: column;
+  min-height: 140vh;
+}
+.header {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 70px;
+  background-color: #8a9439; 
+}
+.logo_container {
+  float: left;
+  width: 100%;
+  height: auto;
+  display: block;
+  position: absolute;
+  top: 5px;
+  left: 20px
+}
+.logo_container a:hover {
+  opacity: 60%;
+}
+.navigation_bar {
+  position: absolute;
+  right: 4%;
+  font-family: "gryphius-mvb-small-caps", serif;
+  font-weight: 650;
+  font-style: normal;
+  font-size: 18px;
+}
+.navigation_bar img {
+  position: absolute;
+  width: 3.5%;
+  height: auto;
+  left: 575px;
+  top: 27px
+}
+.navigation_bar li {
+  float: right;
+  margin:0px;
+  padding: 0px 25px;
+  list-style-type: none;
+  overflow: hidden;
+}
+ul li a {
+  display: block;
+  color: black;
+  text-align: center;
+  padding-top: 10px;
+  text-decoration: none;
+}
+ul li a:hover {
+  color: #FFFEF0;
+}
+.filter {
+  position: absolute;
+  left: 10px;
+  top: 100px;
+  width: 250px;
+  height: 40px;
+  padding-bottom: 12px;
+  padding-left: 12px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  background-color: #e3e2d7;
+  font-size: 13px;
+  border-radius: 30px;
+}
+.filter img {
+  position: absolute;
+  left: 220px;
+  top: 10px
+}
+.search {
+  position: absolute;
+  right: 7px;
+  top: 98px;
+  width: 250px;
+  height: 40px;
+  padding-bottom: 12px;
+  padding-left: 12px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  background-color: #e3e2d7;
+  font-size: 13px;
+  border-radius: 30px;
+}
+.home_search {
+  position: absolute;
+  align-content: center;
+  right: 450px;
+  top: 98px;
+  width: 500px;
+  height: 40px;
+  padding-bottom: 12px;
+  padding-left: 12px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  background-color: #e3e2d7;
+  font-size: 13px;
+  border-radius: 30px;
+}
+.home_search img {
+  position: absolute;
+  right: 12px;
+  top: 10px
+}
+.search img {
+  position: absolute;
+  right: 12px;
+  top: 10px
+}
+.sub_title {
+  position: absolute;
+  top: 80px;
+  right: 660px;
+  float: center;
+  font-family: "gryphius-mvb", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px
+}
+.aboutimg {
+  position: absolute;
+  width: 100%;
+  height: 400px;
+  top: 170px;
+  left: 0;
+}
+.aboutimg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.home_title {
+  position: absolute;
+  top: 650px;
+  right: 525px;
+  font-family: "gryphius-mvb-small-caps", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px
+}
+.homeimg {
+  width: 100%;
+  height: 500px;
+  margin: 170px 0px 0px 0px;
+}
+.homeimg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ant_rightpng img{
+  position: absolute;
+  width: 3%;
+  height: auto;
+  top: 735px;
+  right: 475px
+}
+.ant_leftpng img{
+  position: absolute;
+  width: 3%;
+  height: auto;
+  top: 735px;
+  left: 460px;
+
+}
+.merchbutton img:hover {
+  opacity: 80%;
+}
+.merchbutton img{
+  position: absolute;
+  width: 30%;
+  height: auto;
+  top: 850px;
+  left: 30px
+}
+.eventbutton img:hover {
+  opacity: 80%;
+}
+.eventbutton img{
+  position: absolute;
+  width: 30%;
+  height: auto;
+  top: 850px;
+  left: 505px
+}
+.staffpicksbutton img:hover {
+  opacity: 80%;
+}
+.staffpicksbutton img{
+  position: absolute;
+  width: 30%;
+  height: auto;
+  top: 850px;
+  right: 30px;
+}
+.event_calendar img {
+  position:absolute;
+  top: 200px;
+}
+.upcoming img {
+  position: absolute;
+  top: 260px;
+  right: 50px;
+}
+.book1 img {
+  position: absolute;
+  top: 300px;
+  left: 50px
+}
+.book1 img {
+  position: absolute;
+  top: 300px;
+  left: 50px
+}
+.item1 img {
+  position: absolute;
+  top: 300px;
+  left: 50px
+}
+.book1 p {
+  position: absolute;
+  top: 330px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.item1 p {
+  position: absolute;
+  top: 330px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.book2 img {
+  position: absolute;
+  top: 300px;
+  right: 380px
+}
+.item2 img {
+  position: absolute;
+  top: 300px;
+  right: 380px
+}
+.book2 p {
+  position: absolute;
+  top: 330px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.item2 p {
+  position: absolute;
+  top: 330px;
+  left: 1075px;
+ font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.book3 img {
+  position: absolute;
+  top: 850px;
+  left: 50px
+}
+.item3 img {
+  position: absolute;
+  top: 850px;
+  left: 50px
+}
+.book3 p {
+  position: absolute;
+  top: 890px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.item3 p {
+  position: absolute;
+  top: 890px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.book4 img {
+  position: absolute;
+  top: 850px;
+  right: 380px
+}
+.item4 img {
+  position: absolute;
+  top: 850px;
+  right: 380px
+}
+.book4 p {
+  position: absolute;
+  top: 890px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.item4 p {
+  position: absolute;
+  top: 890px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.book5 img {
+  position: absolute;
+  top: 1400px;
+  left: 50px
+}
+.item5 img {
+  position: absolute;
+  top: 1400px;
+  left: 30px
+}
+.book5 p {
+  position: absolute;
+  top: 1450px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.item5 p {
+  position: absolute;
+  top: 1450px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.book6 img {
+  position: absolute;
+  top: 1400px;
+  right: 380px
+}
+.item6 img {
+  position: absolute;
+  top: 1320px;
+  right: 80px
+}
+.book6 p {
+  position: absolute;
+  top: 1450px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.item6 p {
+  position: absolute;
+  top: 1450px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+}
+.book1 h1 {
+  position: absolute;
+  top: 300px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.item1 h1 {
+  position: absolute;
+  top: 300px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.book2 h2 {
+  position: absolute;
+  top: 300px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.item2 h2 {
+  position: absolute;
+  top: 300px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.book3 h3 {
+  position: absolute;
+  top: 850px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.item3 h3 {
+  position: absolute;
+  top: 850px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.book4 h4 {
+  position: absolute;
+  top: 850px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.item4 h4 {
+  position: absolute;
+  top: 850px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.book5 h5 {
+  position: absolute;
+  top: 1400px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.item5 h5 {
+  position: absolute;
+  top: 1400px;
+  left: 350px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.book6 h6 {
+  position: absolute;
+  top: 1390px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.item6 h6 {
+  position: absolute;
+  top: 1390px;
+  left: 1075px;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 17px;
+}
+.book1button img {
+  position: absolute;
+  width: 10%;
+  height: auto;
+  top: 390px;
+  left: 350px
+}
+.book2button img{
+  position: absolute;
+  width: 10%;
+  height: auto;
+  top: 390px;
+  right: 220px
+}
+.book3button img{
+  position: absolute;
+  width: 10%;
+  height: auto;
+  top: 950px;
+  left: 350px
+}
+.book4button img{
+  position: absolute;
+  width: 10%;
+  height: auto;
+  top: 950px;
+  right: 220px
+}
+.book5button img{
+  position: absolute;
+  width: 10%;
+  height: auto;
+  top: 1510px;
+  left: 350px
+}
+.book6button img{
+  position: absolute;
+  width: 10%;
+  height: auto;
+  top: 1510px;
+  right: 220px
+}
+.book1_text {
+  position: absolute;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 11pt;
+  width: 350px;
+  height: auto;
+  left: 350px;
+  margin-top: 435px;
+}
+.book2_text {
+  position: absolute;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 11pt;
+  width: 350px;
+  height: auto;
+  left: 1075px;
+  margin-top: 435px;
+}
+.book3_text {
+  position: absolute;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 11pt;
+  width: 350px;
+  height: auto;
+  left: 350px;
+  margin-top: 1000px;
+}
+.book4_text {
+  position: absolute;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  width: 350px;
+  height: auto;
+  left: 1075px;
+  margin-top: 1000px;
+}
+.book5_text {
+  position: absolute;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 11pt;
+  width: 350px;
+  height: auto;
+  left: 350px;
+  margin-top: 1560px;
+}
+.book6_text {
+  position: absolute;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 11pt;
+  width: 350px;
+  height: auto;
+  left: 1075px;
+  margin-top: 1560px;
+}
+.aboutus {
+  position: absolute;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 13pt;
+  width: 90%;
+  height: auto;
+  text-align: center;
+  top: 600px;
+  margin: 0px 60px;
+}
+footer {
+  margin-top: auto;
+  height: 70px;
+  background-color: #8a9439;
+}
+.footer_text {
+  float: right;
+  font-family: "forma-djr-micro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  margin: 10px 15px;
+  color: #FFFEF0
+}
+.social_media_icons a {
+  float:left;
+  margin: 10px 20px;
+  padding: 14px 10px;
+}
+.social_media_icons a:hover {
+  opacity: 70% ;
+}
+.navigation_bar img:hover {
+  opacity: 50%;
+  cursor: pointer
+}
+.book1button img:hover {
+  opacity: 70%;
+  cursor: pointer
+}
+.book2button img:hover {
+  opacity: 70%;
+  cursor: pointer
+}
+.book3button img:hover {
+  opacity: 70%;
+  cursor: pointer
+}
+.book4button img:hover {
+  opacity: 70%;
+  cursor: pointer
+}
+.book5button img:hover {
+  opacity: 70%;
+  cursor: pointer
+}
+.book6button img:hover {
+  opacity: 70%;
+  cursor: pointer
+}
